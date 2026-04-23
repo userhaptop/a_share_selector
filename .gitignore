@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# Secrets / local config
+.env
+.env.*
+config.yaml
+.streamlit/secrets.toml
+
+# Logs
+logs/
+*.log
+
+# Local runtime data / cache
+data/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
